@@ -1,0 +1,12 @@
+{
+    "dealer": 1,
+    "status": "DRAFT",
+    "notes": "Test Order",
+    "items": [
+        {
+            "product": 1,
+            "quantity": 10,
+            "unit_price": "500.00"
+        }
+    ]
+}
